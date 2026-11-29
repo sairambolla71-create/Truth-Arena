@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Truth Arena is a simple educational tool for reviewing claims and thinking critically about online information.">
+  <title>Truth Arena | Check Before You Share</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Truth Arena home"><span class="brand-mark">TA</span><span>TRUTH <b>ARENA</b></span></a>
+    <span class="location-pill">AP • ANDHRA PRADESH</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> THINK CLEAR. SHARE RESPONSIBLY.</div>
+      <h1>Every claim has<br><span>another side.</span></h1>
+      <p class="intro">Paste a news headline, message, or claim. Truth Arena helps you review it critically before you share it.</p>
+    </section>
+
+    <section class="checker panel" aria-labelledby="checker-title">
+      <div class="panel-heading">
+        <div>
+          <p class="section-label">CLAIM REVIEW</p>
+          <h2 id="checker-title">What do you want to check?</h2>
+        </div>
+        <span class="step-count">01 / 03</span>
+      </div>
+      <label for="claim">Paste the claim or message</label>
+      <textarea id="claim" maxlength="2000" placeholder="Example: A message says schools across Andhra Pradesh will be closed tomorrow..." rows="5"></textarea>
+      <div class="input-footer"><span id="char-count">0 / 2000</span><button id="clear-btn" class="text-button" type="button">Clear text</button></div>
+      <button id="check-btn" class="primary-button" type="button"><span>Review this claim</span><span aria-hidden="true">↗</span></button>
+      <p class="disclaimer">Educational demo only. This tool does not independently verify facts or access live news sources.</p>
+      <div id="result" class="result hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="how-section">
+      <div class="section-head"><p class="section-label">A BETTER WAY TO SHARE</p><h2>Pause. Check. Then decide.</h2></div>
+      <div class="steps">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find the original</h3><p>Look for the original article, official notice, or full statement—not just a forwarded screenshot.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">◎</div><h3>Compare sources</h3><p>Check whether multiple credible, independent sources report the same information.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Check the context</h3><p>Confirm the date, location, author, evidence, and whether images or quotes are being used accurately.</p></article>
+      </div>
+    </section>
+
+    <section class="sources panel">
+      <div><p class="section-label">USEFUL HABIT</p><h2>Prefer primary sources.</h2><p>For public announcements in Andhra Pradesh, look for the relevant government department or official organisation's own website and verified channels.</p></div>
+      <div class="source-note"><span class="source-symbol">↗</span><div><strong>Remember</strong><p>A confident tone, lots of shares, or a polished graphic is not proof that a claim is true.</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">TA</span><span>TRUTH <b>ARENA</b></span></a><p>Built for digital awareness • Student project</p><p class="footer-small">Truth Arena provides guidance, not a factual verdict.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
